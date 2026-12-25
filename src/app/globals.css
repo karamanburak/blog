@@ -154,6 +154,8 @@ body {
 }
 .article pre {
   background: rgb(var(--surface));
+  /* a block without a language has no token colours, so it needs the theme's own text colour */
+  color: rgb(var(--fg));
   border: 1px solid rgb(var(--line));
   border-radius: 12px;
   padding: 1.1em 0;
